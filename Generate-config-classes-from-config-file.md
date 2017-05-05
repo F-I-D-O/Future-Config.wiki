@@ -5,7 +5,7 @@
     <config.path>/path/to/config/file/configFileName.cfg</config.path>
 </properties>
 ```
-```
+
 # Add repository to your project's pom 
 Because the FutureConfig library is not released yet, you have to add the maven central snapshot repository to your projects pom like this:
 

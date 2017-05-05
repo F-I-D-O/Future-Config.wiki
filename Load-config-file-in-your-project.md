@@ -22,12 +22,6 @@ Because the FutureConfig library is not released yet, you have to add the maven 
     </repository>
 </repositories>
 ```
-## Add path to config file to pom:
-```
-<properties>
-    <config.path>/path/to/config/file/configFileName.cfg</config.path>
-</properties>
-```
 
 ## add config location file to the resource root folder
 Add file named config-location.txt to `src/main/resources` folder of your project. File should contain exactly one line:
@@ -58,3 +52,6 @@ import ninja.fido.config.Configuration;
 ```
 Config config = Configuration.load(new Config());
 ```
+
+# build your project
+Use your IDE build functionality or run `mvn compile`

@@ -47,3 +47,14 @@ To turn on resource filtering, add this to the build section:
     </resource>
 </resources>
 ```
+
+# Configure your java project
+## Add import 
+```
+import ninja.fido.config.Configuration;
+```
+
+## Load configuration:
+```
+Config config = Configuration.load(new Config());
+```

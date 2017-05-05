@@ -5,6 +5,19 @@
     <config.path>/path/to/config/file/configFileName.cfg</config.path>
 </properties>
 ```
+```
+# Add repository to your project's pom 
+Because the FutureConfig library is not released yet, you have to add the maven central snapshot repository to your projects pom like this:
+
+```
+<repositories>
+    <repository>
+        <id>ossrhs</id>
+        <name>Maven central snapshot repository</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+    </repository>
+</repositories>
+```
 
 # Add config plugin to your project's pom plugins section:
 ```

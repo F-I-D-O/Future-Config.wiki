@@ -6,17 +6,17 @@
 </properties>
 ```
 
-# Add repository to your project's pom 
-Because the FutureConfig library is not released yet, you have to add the maven central snapshot repository to your projects pom like this:
+# Add plugin repository to your project's pom 
+Because the FutureConfig library is not released yet, you have to add the maven central snapshot **plugin** repository to your projects pom like this:
 
 ```
-<repositories>
-    <repository>
+<pluginRepositories>
+    <pluginRepository>
         <id>ossrhs</id>
         <name>Maven central snapshot repository</name>
         <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-    </repository>
-</repositories>
+    </pluginRepository>
+</pluginRepositories>
 ```
 
 # Add config plugin to your project's pom plugins section:

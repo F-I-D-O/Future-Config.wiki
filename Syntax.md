@@ -1,4 +1,4 @@
-# Simple data types
+# Simple data type properties
 
 ## Integer
 `some_int: 695`
@@ -61,3 +61,15 @@ Or you can put an object inside an array:
             tail: true
         }
     ]
+
+# References
+All properties can be referenced using `$`. They can be referenced from anywhere in the config file:
+
+    root_dir: "~/experiment"
+    image_dir: $root_dir + "/img"
+    new_experiment:
+    {
+        duration: 2000
+        dir: $root_dir + "/new_experiment"
+    }
+

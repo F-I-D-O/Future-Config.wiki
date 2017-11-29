@@ -8,12 +8,11 @@
 
 # Objects and arrays
 ## Object
-`
-object: 
-{
-    integer: 1
-    another_integer: 5
-    string: 'string'
-    ...
-}
-`
+
+    object: 
+    {
+        integer: 1
+        another_integer: 5
+        string: 'string'
+        ...
+    }

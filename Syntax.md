@@ -33,9 +33,9 @@
 Be aware that arrays have to be homogenous ie, they have to contain only one data type
 
 ## Array and Object composition
-Arrays and object can be somposed. Zou can put array inside object:
+Arrays and object can be composed. You can put an array inside an object:
 
-object: 
+    object: 
     {
         integer: 1
         another_integer: 5
@@ -48,7 +48,7 @@ object:
         ]
     }
 
-Or you can put object inside an array:
+Or you can put an object inside an array:
 
     zoo:
     [

@@ -73,3 +73,19 @@ All properties can be referenced using `$`. They can be referenced from anywhere
         dir: $root_dir + "/new_experiment"
     }
 
+When you want to reference variables inside object, use `.`:
+
+    root_dir: "~/experiment"
+    image_dir: $root_dir + "/img"
+    new_experiment:
+    {
+        duration: 2000
+        dir: $root_dir + "/new_experiment"
+        maps:
+        {
+             map_1: $new_experiment.dir + "/map1"
+             map_2: $new_experiment.dir + "/map2"
+        }
+    }
+
+

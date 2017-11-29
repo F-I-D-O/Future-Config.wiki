@@ -1,10 +1,16 @@
 # Simple data types
+
 ## Integer
 `some_int: 695`
+
 ## Float
 `float: 4.19`
+
 ## String
 `nice_string: 'String'`
+
+## Boolean
+`bool: true` or `bool: false`
 
 # Objects and arrays
 ## Object
@@ -16,3 +22,42 @@
         string: 'string'
         ...
     }
+## Array
+
+    array:
+    [
+        1
+        48
+    ]
+
+Be aware that arrays have to be homogenous ie, they have to contain only one data type
+
+## Array and Object composition
+Arrays and object can be somposed. Zou can put array inside object:
+
+object: 
+    {
+        integer: 1
+        another_integer: 5
+        string: 'string'
+        array:
+        [
+            2
+            3
+            5
+        ]
+    }
+
+Or you can put object inside an array:
+
+    zoo:
+    [
+        {
+            legs: 2
+            tail: false
+        }
+        {
+            legs: 4
+            tail: true
+        }
+    ]

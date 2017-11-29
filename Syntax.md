@@ -63,7 +63,18 @@ Or you can put an object inside an array:
     ]
 
 # References
-All properties can be referenced using `$`. They can be referenced from anywhere in the config file:
+All properties can be referenced using `$`.
+
+    var: true
+    second_var: $var
+
+You can concatenate strings and references:
+
+    right: "right"
+    left: "left"
+    all: $left + " middle " + $right
+
+Properties can be referenced from anywhere in the config file:
 
     root_dir: "~/experiment"
     image_dir: $root_dir + "/img"
